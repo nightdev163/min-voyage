@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "f5e4c5fc01b38c2c",
+        "id": "e95608c3f526d75a",
         "type": "tabs",
         "children": [
           {
-            "id": "dff37b4f8c9d0aa0",
+            "id": "2e12b84c1eef98ea",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "README.md.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "README.md"
             }
           }
         ]
@@ -79,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 322.1608085632324
   },
   "right": {
     "id": "433b9963e4c49831",
@@ -95,8 +99,9 @@
             "state": {
               "type": "backlink",
               "state": {
-                "collapseAll": false,
-                "extraContext": false,
+                "file": "README.md.md",
+                "collapseAll": true,
+                "extraContext": true,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
@@ -155,19 +160,21 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "README.md.md",
                 "followCursor": false,
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
               "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 351.939453125,
     "collapsed": true
   },
   "left-ribbon": {
@@ -181,6 +188,44 @@
       "bases:Create new base": false
     }
   },
-  "active": "dff37b4f8c9d0aa0",
-  "lastOpenFiles": []
+  "active": "2e12b84c1eef98ea",
+  "lastOpenFiles": [
+    "draft.md",
+    "README.md.md",
+    "Untitled.base",
+    "Untitled.canvas",
+    "30-learning/web3-defi/DEX aggregator.md",
+    "10-projects/domain-map/05-Entity/Capital Efficiency.md",
+    "10-projects/domain-map/05-Entity/Position Price range.md",
+    "10-projects/domain-map/05-Entity/Liquidity Position.md",
+    "10-projects/domain-map/04-Concept/Yield vs Return.md",
+    "10-projects/domain-map/04-Concept/Trading Fees or Swap Fees.md",
+    "10-projects/domain-map/04-Concept/Rebalancing.md",
+    "10-projects/domain-map/04-Concept/Price Range.md",
+    "10-projects/domain-map/04-Concept/Impermanent Loss (IL).md",
+    "10-projects/domain-map/05-Entity/Liquidity Provider.md",
+    "10-projects/domain-map/domain-map-overview.md",
+    "10-projects/domain-map/05-Entity/Entity-Introudce.md",
+    "10-projects/domain-map/dir-design.md",
+    "10-projects/domain-map/04-Concept/FAQ-Concept",
+    "10-projects/seer-insights/market-map/statistic How to distribute a 10,000 usd to earn maximum.md",
+    "10-projects/seer-insights/market-map/reddit-How to do How to distribute a 10,000 usd to earn maximum.md",
+    "10-projects/seer-insights/market-map/reddit-How do you automate monitoring for active DeFi positions.md",
+    "10-projects/seer-insights/market-source/introduce.md",
+    "10-projects/seer-insights/market-source/yield/How to distribute a 10,000 usd to earn maximum.md",
+    "10-projects/seer-insights/market-source/job/how you landed your first job.md",
+    "10-projects/domain-map/10-explore-note/261006.md",
+    "10-projects/domain-map/00-Demand/Demand-Introduce.md",
+    "10-projects/seer-insights/market-info semi-finished/261005/statistic 03.md",
+    "10-projects/seer-insights/market-info semi-finished/261005/statistic 02.md",
+    "10-projects/seer-insights/market-info semi-finished/261005/statistic 01.md",
+    "10-projects/domain-map/10-explore-note",
+    "10-projects/domain-map/06-Relations",
+    "10-projects/domain-map/05-Entity",
+    "10-projects/domain-map/04-Concept",
+    "10-projects/domain-map/03-Product",
+    "10-projects/domain-map/02-Protocol",
+    "10-projects/domain-map/01-Business",
+    "10-projects/domain-map/00-Demand"
+  ]
 }
